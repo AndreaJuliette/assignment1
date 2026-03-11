@@ -1,0 +1,15 @@
+services:
+  grobid:
+    image: lfoppiano/grobid:0.8.1
+    ports:
+      - "8070:8070"
+
+  pipeline:
+    build: .
+    depends_on:
+      - grobid
+    volumes:
+      - ./data/papers:/app/data/papers:ro
+      - ./output:/app/output
+    environment:
+      - GROBID_URL=http://grobid:8070

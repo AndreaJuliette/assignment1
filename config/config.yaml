@@ -1,0 +1,26 @@
+
+# Pipeline Configuration
+
+# Grobid server settings
+grobid:
+  server_url: "http://localhost:8070"
+  timeout: 60
+
+# Input / output paths
+paths:
+  input_dir: "data/papers"
+  output_dir: "output/results"
+  figures_dir: "output/figures"
+
+# Word cloud settings
+wordcloud:
+  width: 1200
+  height: 600
+  max_words: 100
+  background_color: "white"
+  colormap: "viridis"
+
+# Visualization settings
+plots:
+  figure_count_color: "#2196F3"
+  dpi: 150
