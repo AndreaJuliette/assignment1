@@ -15,7 +15,7 @@ logging.basicConfig(
     handlers=[logging.StreamHandler(sys.stdout)],
 )
 
-logger = logging.getLogger(__name__)
+logger = logging.getLogger("wait_for_grobid")
 
 url = os.getenv("GROBID_URL", "http://grobid:8070") + "/api/isalive"
 
